@@ -1,5 +1,7 @@
 # UrbanCart Retail Sales Analytics | SQL
 
+> **Main deliverable:** [UrbanCart Retail Sales Analytics.pptx](UrbanCart%20Retail%20Sales%20Analytics.pptx) contains the complete analysis with insights and recommendations for all 25 business questions. This README gives a summary of the project.
+
 ## 1. Purpose of the Analysis
 
 UrbanCart is a growing online retail shop that serves customers across 10 cities in Bangladesh. The management team wants to make better decisions using data. This project analyzes UrbanCart's transactional data from **September to December 2025** to support four business goals:
@@ -58,32 +60,15 @@ The database has **5 tables**: 2 dimension tables (descriptive data) and 3 fact 
 | Unique products | 41 |
 | Order statuses | Completed, Pending, Cancelled |
 | Payment methods | COD, bKash, Nagad, Debit Card, Credit Card |
+| Total revenue | 2,245,122 |
+| Average order value | About 1,870 |
+| Average basket size | About 4 items per order |
 
 ---
 
 ## 3. Key Results
 
-### 3.1 Business Overview
-
-**Q1. Total orders**
-
-<img src="2.%20Total%20Orders.jpg" alt="Total Orders" width="300">
-
-**Q3. Percentage of customers using Gmail**
-
-<img src="4.%20Gmail%20User%28%25%29.jpg" alt="Gmail Users" width="300">
-
-**Q6. Total revenue**
-
-<img src="6.%20Total%20Revenue.jpg" alt="Total Revenue" width="300">
-
-**Q9. Average order value and average basket size**
-
-<img src="9.%20Avg%20Order%20Value%20%26%20Avg%20Basket%20Size.jpg" alt="AOV and Basket Size" width="400">
-
-UrbanCart received **1,200 orders** and generated a total revenue of **2,245,122**. The average order value is about **1,870**, and customers buy about **4 items** per order. Most customers use a Gmail account.
-
-### 3.2 Sales Trends and Cities
+### 3.1 Sales Trends and Cities
 
 **Q2. Cities with the highest orders and revenue**
 
@@ -95,7 +80,7 @@ UrbanCart received **1,200 orders** and generated a total revenue of **2,245,122
 
 Barishal had the most orders (173) and the highest revenue (318,460), followed by Sylhet and Chattogram. Dhaka, the capital, produced relatively few orders. Monthly orders were: September 243, October 413, November 371 and December 173 (partial month), so **October was the peak month**.
 
-### 3.3 Products and Categories
+### 3.2 Products and Categories
 
 **Q7. Revenue by category**
 
@@ -107,7 +92,7 @@ Barishal had the most orders (173) and the highest revenue (318,460), followed b
 
 Fashion, Grocery, Electronics, Beverages and Personal Care are the top revenue categories. Dairy, Home Care and Poultry contribute the least. **Power Bank 10000mAh**, **Nazirshail Rice 5kg**, **Ladies Bag** and **Miniket Rice 5kg** are the highest revenue products.
 
-### 3.4 Inventory Risk
+### 3.3 Inventory Risk
 
 **Q10. Products with high sales volume but low stock**
 
@@ -115,41 +100,23 @@ Fashion, Grocery, Electronics, Beverages and Personal Care are the top revenue c
 
 Power Bank 10000mAh has sold 320 units but only 90 units remain in stock. Men's Wallet, Ladies Bag, Horlicks 500g and Bru Coffee 200g also have high demand with low stock and need quick replenishment.
 
-### 3.5 Customer Cancellations
+### 3.4 Customer Cancellations
 
 **Q12. Cancellation rate by city**
 
 <img src="12.1%20Cancellation%20Rate%20By%20Cities.jpg" alt="Cancellation rate by city" width="700">
 
-**Q12. Cancellation rate by customer**
-
-<img src="12.2%20Customers%20Cancellation%20Rate%20.jpg" alt="Customer cancellation rate 1" width="700">
-
-<img src="12.3%20Customers%20Cancellation%20Rate.jpg" alt="Customer cancellation rate 2" width="700">
-
-<img src="12.4%20Customers%20Cancellation%20Rate.jpg" alt="Customer cancellation rate 3" width="700">
-
 **Gazipur** has the highest city cancellation rate at **27.18%**. Rangpur, Rajshahi and Dhaka are also above 20%. Some customers cancel about half of their orders, for example Rakib (52.94%), Tanvir (50%) and Maliha (50%).
 
-### 3.6 Customer Purchasing Behavior
+### 3.5 Customer Purchasing Behavior
 
 **Q13. Purchasing pattern by gender**
 
 <img src="13.%20Purchasing%20Pattern%20Comparison%20By%20Gender.jpg" alt="Purchasing pattern by gender" width="700">
 
-**Q14. Customer purchasing pattern since account creation**
-
-<img src="14.1%20Customer%20Purchasing%20Pattern.jpg" alt="Customer purchasing pattern 1" width="700">
-
-<img src="14.2%20Customer%20Purchasing%20Pattern.jpg" alt="Customer purchasing pattern 2" width="700">
-
-<img src="14.3%20Customer%20Purchasing%20Pattern.jpg" alt="Customer purchasing pattern 3" width="700">
-
-<img src="14.4%20Customer%20Purchasing%20Pattern.jpg" alt="Customer purchasing pattern 4" width="700">
-
 Grocery is the best-selling category. Male customers bought more units than female customers in every category except Poultry. About **70% of customers placed orders in every month**, which shows strong repeat buying.
 
-### 3.7 Payment Analysis
+### 3.6 Payment Analysis
 
 **Q17. Most used payment methods**
 
@@ -165,23 +132,16 @@ Grocery is the best-selling category. Male customers bought more units than fema
 
 **Cash on Delivery (COD)** is the most used method (**40.67%** of payments), followed by bKash and Nagad. COD is the top choice in every city except Dhaka, where bKash is preferred. Card payments are highest in Rajshahi and Barishal. COD also has a high cancellation rate.
 
-### 3.8 Pricing Analysis
+### 3.7 Additional Results
 
-**Q22. Product price compared with the category average price**
-
-<img src="22.1%20Comparison%20of%20Product%20Price%20to%20Avg%20Category%20Price.jpg" alt="Price comparison 1" width="700">
-
-<img src="22.2%20Comparison%20of%20Product%20Price%20to%20Avg%20Category%20Price.jpg" alt="Price comparison 2" width="700">
-
-Miniket Rice, Nazirshail Rice and Power Bank are priced well above their category averages. Grocery essentials such as Potato, Onion and Green Chilli are priced below their category averages.
-
-### 3.9 Results Available in the Excel File
-
-Some results are large tables and are stored in `Urban Cart Analysis.xlsx` instead of images:
+The remaining results are available in the PowerPoint presentation and in `Urban Cart Analysis.xlsx`:
 
 - Q11: Top customers by revenue
+- Q12: Cancellation rate by customer
+- Q14: Customer purchasing pattern since account creation
 - Q15 and Q16: Customers who ordered in October but not in December, and customers who ordered in both months
 - Q20 and Q21: Payment methods of high-value orders (above 3,500) and average items per order (about 4 for every payment method)
+- Q22: Product price compared with the category average price
 - Q23 and Q24: Product pairs bought together (820 pairs) and highest value pairs
 - Q25: Daily sales report from September to December
 
@@ -210,6 +170,10 @@ Some results are large tables and are stored in `Urban Cart Analysis.xlsx` inste
 - COD is the most used method (40.67%) but has a high cancellation rate. Asking frequent cancellers to pay in advance is worth considering.
 - COD handled the most high-value orders (51), followed by bKash (36) and Nagad (25).
 - Mobile banking (bKash, Nagad) is popular, so partnerships and other mobile payment options could be explored.
+
+**Pricing**
+
+- Miniket Rice, Nazirshail Rice and Power Bank are priced well above their category averages, while grocery essentials such as Potato, Onion and Green Chilli are priced below.
 
 **Bundling and recommendations**
 
@@ -240,8 +204,8 @@ Some results are large tables and are stored in `Urban Cart Analysis.xlsx` inste
 
 | File | Description |
 | --- | --- |
+| `UrbanCart Retail Sales Analytics.pptx` | **Main deliverable.** Presentation with insights and recommendations |
 | `Urban Cart.sql` | All SQL queries used to answer the 25 business questions |
 | `Urban Cart Analysis.xlsx` | SQL query outputs organized in Excel sheets |
-| `UrbanCart Retail Sales Analytics.pptx` | Presentation with insights and recommendations |
 | `1. ER Diagram of Urban Cart.jpg` | Database ER diagram |
-| `2.` to `22.2` `.jpg` files | Result screenshots, numbered by business question |
+| `.jpg` files (numbered) | Result screenshots, numbered by business question |
